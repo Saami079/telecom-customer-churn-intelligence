@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.pyc
+
+data/processed/
+data/tableau/
+
+tableau/*.twb
+tableau/*.twbx

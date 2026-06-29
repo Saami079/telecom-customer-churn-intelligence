@@ -1,0 +1,36 @@
+DROP TABLE IF EXISTS telco_customer_churn;
+
+CREATE TABLE telco_customer_churn (
+    customer_id VARCHAR(50) PRIMARY KEY,
+    gender VARCHAR(20),
+    senior_citizen VARCHAR(10),
+    partner VARCHAR(10),
+    dependents VARCHAR(10),
+    tenure INT,
+    phone_service VARCHAR(10),
+    multiple_lines VARCHAR(30),
+    internet_service VARCHAR(30),
+    online_security VARCHAR(30),
+    online_backup VARCHAR(30),
+    device_protection VARCHAR(30),
+    tech_support VARCHAR(30),
+    streaming_tv VARCHAR(30),
+    streaming_movies VARCHAR(30),
+    contract VARCHAR(30),
+    paperless_billing VARCHAR(10),
+    payment_method VARCHAR(50),
+    monthly_charges NUMERIC(10,2),
+    total_charges NUMERIC(10,2),
+    churn VARCHAR(10),
+
+    tenure_risk_band VARCHAR(30),
+    customer_value_tier VARCHAR(30),
+    revenue_at_risk NUMERIC(12,2),
+    churn_pressure_score NUMERIC(12,2),
+    service_dependency_score INT,
+    service_stickiness_score NUMERIC(12,2),
+    customer_stability_score NUMERIC(12,2),
+    retention_priority_index NUMERIC(12,2),
+    high_risk_high_value_segment BOOLEAN,
+    contract_volatility_score INT
+);
